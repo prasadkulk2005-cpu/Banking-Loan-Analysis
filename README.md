@@ -1,109 +1,135 @@
-# 🏦 Banking Loan Analysis
+# 🏦 Banking & Loan Analysis
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Project-Banking%20Loan%20Analysis-blue?style=for-the-badge](https://img.shields.io/badge/Project-Banking%20Loan%20Analysis-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Domain-Financial%20Analytics-green?style=for-the-badge](https://img.shields.io/badge/Domain-Financial%20Analytics-green?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-success?style=for-the-badge](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)" />
-\</p>
+### 📊 Data Analytics Project | Excel • SQL • Power BI • Python
+
+---
 
 ## 📌 Project Overview
 
-The **Banking Loan Analysis** project focuses on analyzing banking loan data to understand customer profiles, loan applications, approval rates, repayment patterns, and credit risk.
+The **Banking & Loan Analysis** project focuses on analyzing banking and loan-related data to identify business trends, evaluate loan performance, understand customer behavior, and assess credit risk.
 
-This project uses **Excel, SQL, Power BI, and Python** to transform raw banking data into meaningful business insights through data cleaning, data analysis, KPI calculations, and interactive dashboards.
+This project uses **Excel, SQL, Power BI, and Python** to perform data cleaning, data transformation, exploratory data analysis, and interactive dashboard development.
 
-## 🎯 Project Objectives
+The main objective is to generate meaningful business insights that help financial institutions make better data-driven decisions.
 
-- Analyze total loan applications and customer information.
-- Identify approved, rejected, and pending loan applications.
-- Evaluate loan distribution by type, location, and customer occupation.
-- Analyze loan payments and default patterns.
-- Understand customer credit scores and credit risk.
-- Build interactive dashboards for better decision-making.
+---
 
 ## 🛠️ Technologies & Tools Used
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=excel](https://skillicons.dev/icons?i=excel)" height="45" alt="Excel" />   \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" height="45" alt="MySQL" />   \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" height="45" alt="Python" />   \<img src="[https://skillicons.dev/icons?i=pandas](https://skillicons.dev/icons?i=pandas)" height="45" alt="Pandas" />   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="45" alt="GitHub" /> \</p>
+| Tool            | Purpose                                              |
+| --------------- | ---------------------------------------------------- |
+| Microsoft Excel | Data cleaning, PivotTables, and preliminary analysis |
+| MySQL           | Data storage, SQL queries, joins, and aggregations   |
+| Power BI        | Interactive dashboards and KPI visualization         |
+| Python          | Data analysis and exploratory data analysis          |
+| Pandas          | Data manipulation and preprocessing                  |
+| NumPy           | Numerical operations                                 |
 
-| Tool            | Purpose                                                     |
-| --------------- | ----------------------------------------------------------- |
-| Microsoft Excel | Data cleaning, validation, PivotTables and initial analysis |
-| MySQL           | Data storage, SQL queries, joins, CTEs and aggregations     |
-| Power BI        | Interactive dashboards, KPIs and visualizations             |
-| Python          | Data analysis, preprocessing and insights                   |
-| Pandas & NumPy  | Data manipulation and numerical analysis                    |
-| GitHub          | Project documentation and version control                   |
+---
 
 ## 📂 Dataset Description
 
 The project uses five datasets:
 
-| Dataset          | Description                                   |
-| ---------------- | --------------------------------------------- |
-| Customers.csv    | Customer personal and financial information   |
-| Loans.csv        | Loan application and loan status details      |
-| LoanDetails.csv  | Loan amount, interest and default information |
-| Payments.csv     | Loan payment transaction details              |
-| CreditScores.csv | Customer credit score information             |
+| Dataset      | Description                           |
+| ------------ | ------------------------------------- |
+| Customers    | Customer information and demographics |
+| Loans        | Loan applications and loan details    |
+| LoanDetails  | Loan status and default information   |
+| Payments     | Customer payment transactions         |
+| CreditScores | Customer credit score information     |
 
-## 📊 Project Workflow
+---
 
-**Phase 1: Data Collection & Cleaning – Excel**
+## 🎯 Project Objectives
 
-- Imported and organized datasets.
-- Checked missing values and duplicate records.
-- Validated data types and column headings.
-- Performed initial analysis using PivotTables.
+- Analyze total customers and loan applications.
+- Identify approved, rejected, and pending loans.
+- Calculate total applied and disbursed loan amounts.
+- Analyze loan repayment and default patterns.
+- Evaluate customer credit scores and credit risk.
+- Identify loan performance across different categories.
+- Build interactive dashboards for business insights.
 
-**Phase 2: Database Management – MySQL**
+---
 
-- Created Banking_Loan_Analysis database.
-- Imported five CSV datasets.
-- Performed SQL queries using JOIN, GROUP BY, HAVING and subqueries.
-- Used aggregate functions and CTEs for business analysis.
+## 🔍 Project Workflow
 
-**Phase 3: Dashboard Development – Power BI**
+**1. Data Collection**
 
-- Connected the banking database.
-- Created DAX measures and calculated KPIs.
-- Developed interactive dashboards.
-- Used cards, bar charts, column charts, slicers and filters.
+- Collected banking and loan datasets in Excel format.
+- Organized data into five separate tables.
 
-**Phase 4: Python Data Analysis**
+**2. Data Cleaning & Preparation – Excel**
 
-- Loaded datasets using Pandas.
-- Performed data cleaning and preprocessing.
-- Analyzed loan approval and rejection patterns.
-- Evaluated repayment behavior and credit risk.
-- Generated meaningful insights using Python.
+- Handled missing and duplicate values.
+- Checked data types and formatting.
+- Used PivotTables and charts for initial analysis.
 
-## 📈 Key Performance Indicators (KPIs)
+**3. Database Management – MySQL**
+
+- Imported datasets into MySQL.
+- Performed SQL Joins, CTEs, Subqueries, and Aggregate Functions.
+- Analyzed loan applications, payments, and defaults.
+
+**4. Data Visualization – Power BI**
+
+- Created interactive dashboards.
+- Designed KPI cards and charts.
+- Analyzed loan performance and customer trends.
+
+**5. Exploratory Data Analysis – Python**
+
+- Performed data preprocessing and cleaning.
+- Used Pandas and NumPy for data analysis.
+- Generated statistical summaries and visual insights.
+
+---
+
+## 📊 Power BI Dashboard Modules
+
+### 1. Executive Summary
 
 - Total Customers
 - Total Loan Applications
 - Approved Loans
-- Rejected Loans
-- Pending Loans
-- Loan Approval Rate
-- Total Loan Amount
+- Approval Rate
 - Total Disbursed Amount
 - Total Payment Amount
-- Defaulted Loans
+- Loan Status Analysis
 
-## 📊 Dashboard Pages
+### 2. Loan Analysis
 
-1. **Executive Summary Dashboard** – Overall banking performance and key financial KPIs.
-2. **Loan Analysis Dashboard** – Loan distribution, loan types and application status.
-3. **Payment Analysis Dashboard** – Payment trends and overdue loan analysis.
-4. **Credit Risk Analysis Dashboard** – Credit score distribution and loan default patterns.
+- Loan Type Distribution
+- Loan Amount Analysis
+- Loan Status by Category
+- Loan Approval and Rejection Trends
 
-## 🔍 Key Business Insights
+### 3. Payment Analysis
 
-- Evaluated loan application and approval trends.
-- Identified loan distribution across different categories.
-- Analyzed customer payment behavior.
-- Examined credit scores and default risk.
-- Developed visual reports to support data-driven decisions.
+- Total Payment Amount
+- Payment by Loan Type
+- Payment Status Analysis
+- Days Past Due Analysis
+
+### 4. Credit Risk Analysis
+
+- Credit Score Distribution
+- Defaulted Loan Analysis
+- Customer Credit Risk
+- Loan Default Trends
+
+---
+
+## 📈 Key Business Insights
+
+- Evaluated loan approval and rejection patterns.
+- Analyzed loan distribution across different categories.
+- Identified repayment trends and overdue payments.
+- Examined customer credit scores and default risks.
+- Developed KPI-based reports to support financial decision-making.
+
+---
 
 ## 📁 Project Structure
 
@@ -132,22 +158,28 @@ Banking-Loan-Analysis/
 └── README.md
 ```
 
+---
+
 ## 💡 Skills Demonstrated
 
 - Data Cleaning & Data Preprocessing
 - Exploratory Data Analysis (EDA)
-- SQL Querying & Database Management
-- DAX & Power BI Dashboard Development
-- Python Data Analysis
-- KPI Development & Business Intelligence
-- Data Visualization & Reporting
-
-## 🚀 Project Outcome
-
-This project demonstrates an end-to-end data analytics workflow by combining Excel, MySQL, Power BI, and Python to analyze banking loan performance, customer behavior, repayment trends, and credit risk.
+- SQL Query Writing
+- Data Modeling
+- DAX & KPI Development
+- Interactive Dashboard Development
+- Business Intelligence
+- Data Visualization
+- Financial Data Analysis
 
 ---
 
-\<p align="center">
-&#x20; \*\*Developed as a Data Analytics Portfolio Project\*\*
-\</p>
+## 🚀 Project Outcome
+
+This project demonstrates an end-to-end data analytics workflow by integrating Excel, MySQL, Power BI, and Python. It transforms raw banking data into meaningful insights through data analysis, SQL queries, and interactive dashboards.
+
+**Domain:** Banking & Financial Analytics
+
+**Project Type:** End-to-End Data Analytics Project
+
+**Author:** Data Analytics Project
